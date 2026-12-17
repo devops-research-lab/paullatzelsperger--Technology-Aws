@@ -10,7 +10,7 @@ jobs:
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: Run Checkstyle
       run: ./gradlew checkstyleMain checkstyleTest checkstyleTestFixtures
@@ -19,7 +19,7 @@ jobs:
     env:
       JACOCO: true
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: Run unit tests
       uses: eclipse-edc/.github/.github/actions/run-tests@main
@@ -30,7 +30,7 @@ jobs:
       JACOCO: true
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: Component Tests
       uses: eclipse-edc/.github/.github/actions/run-tests@main
@@ -39,7 +39,7 @@ jobs:
   End-To-End-Tests:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: End to End Integration Tests
       uses: eclipse-edc/.github/.github/actions/run-tests@main
@@ -50,7 +50,7 @@ jobs:
       JACOCO: true
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: Component Tests
       uses: eclipse-edc/.github/.github/actions/run-tests@main
@@ -77,7 +77,7 @@ jobs:
           MINIO_ROOT_USER: root
           MINIO_ROOT_PASSWORD: password
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: AWS Tests
       uses: eclipse-edc/.github/.github/actions/run-tests@main
@@ -112,7 +112,7 @@ jobs:
     runs-on: ubuntu-latest
     if: always()
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Download Artifacts
       uses: actions/download-artifact@v4
       with:

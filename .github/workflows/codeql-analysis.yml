@@ -12,7 +12,7 @@ jobs:
         language:
         - java
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: eclipse-edc/.github/.github/actions/setup-build@main
     - name: Initialize CodeQL
       uses: github/codeql-action/init@v3
