@@ -7,7 +7,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Create tag on current branch (main)
-      uses: actions/github-script@v6
+      uses: actions/github-script@v9
       with:
         script: "github.rest.git.createRef({\n  owner: context.repo.owner,\n  repo: context.repo.repo,\n  ref: 'refs/tags/v${{ env.EDC_VERSION }}',\n  sha: context.sha\n})\n"
     - name: Merge main -> releases
