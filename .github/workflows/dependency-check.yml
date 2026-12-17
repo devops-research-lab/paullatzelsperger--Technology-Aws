@@ -1,14 +1,13 @@
-name: 'Dependency Review'
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-
+name: Dependency Review
 permissions:
   contents: read
-
 jobs:
   check:
     uses: eclipse-edc/.github/.github/workflows/dependency-check.yml@main
     secrets: inherit
+'on':
+  push:
+    branches:
+    - main
+  pull_request: null
+  workflow_dispatch: null
